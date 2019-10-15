@@ -11,3 +11,9 @@ Broadcast是一个抽象类，核心的方法都是由其具体实现类来实�
     protected def doUnpersist(blocking: Boolean)  
     protected def doDestroy(blocking: Boolean)  
 `}`
+
+***
+
+具体的实现类TorrentBroadcast，工作机制如下：
+1. Driver将序列化的对象分成若干个小块，并将这些数据库存储在Driver的BlockManager中。
+2. Executor首先尝试从自己的BlockManager中获取数据对象，如果不存在就远程从Driver中或者其他正在运行的Executor中获取。如果从其他地方获取到了数据块就保存到自己的BlockManager中用来提供给其他Executor获取数据
