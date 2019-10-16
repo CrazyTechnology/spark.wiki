@@ -1,6 +1,6 @@
 **_broadcast的作用：_**  
   广播变量使应用程序在每台机器上保留一份只读的变量，从而取代了在每个task中复制一份数据。
-
+![Broadcast工作机制](https://github.com/CrazyTechnology/spark/blob/spark%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90-2.1/docs/img/Broadcast.jpg)
 ***
 
 Broadcast是一个抽象类，核心的方法都是由其具体实现类来实现的  
