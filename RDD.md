@@ -8,3 +8,4 @@
 1.通过加载外部数据源  
 2.通过其他RDD转换
 [RDD的学术文档](http://people.csail.mit.edu/matei/papers/2012/nsdi_spark.pdf)
+![RDD的操作](https://github.com/CrazyTechnology/spark/blob/spark%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90-2.1/docs/img/RDD%E7%9A%84%E6%93%8D%E4%BD%9C.jpg)
